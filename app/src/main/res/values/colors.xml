@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+        <!-- UI -->
+        <color name="header_blue">#98DEFF</color>
+        <color name="white_body">#FFFFFFFF</color>
+        <color name="text_primary">#213B4E</color>
+
+
+</resources>
